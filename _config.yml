@@ -12,7 +12,7 @@ site_theme               : "air" # The available themes options are "default", "
 title                    : "Shuwei Li"
 title_separator          : "-"
 name                     : &name "Shuwei Li"
-description              : &description "Ph.D. candidate at National University of Singapore"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Ph.D. from National University of Singapore"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://NothingIknow.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "IMG_5543-2.png"
   name             : "Shuwei Li"
   pronouns         : # example: "she/her"  
-  bio              : "Ph.D. candidate at National University of Singapore"
+  bio              : "Ph.D. from National University of Singapore"
   location         : "Singapore"
   employer         : "National University of Singapore"
   uri              : # URL
