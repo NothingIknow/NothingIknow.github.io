@@ -87,6 +87,19 @@ $narrow-width: 760px;
   }
 }
 
+.about-news {
+  font-size: 0.875em;
+
+  ul {
+    margin-top: 0.5em;
+    padding-left: 1.2em;
+  }
+
+  li {
+    margin-bottom: 0.35em;
+  }
+}
+
 /* Publication titles: no underline (kept only on hover) */
 .archive .archive__item-title a {
   text-decoration: none;

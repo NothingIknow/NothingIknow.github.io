@@ -12,7 +12,7 @@ redirect_from:
 
 My name is Shuwei Li (李书伟). I will soon be joining a research lab in Singapore as a research fellow, working on parametric memory. I received my Ph.D. from the [National University of Singapore](https://www.nus.edu.sg/), where I was advised by Prof. [Robby T. Tan](https://tanrobby.github.io/). Prior to that, I received my bachelor’s degree from [Southeast University](https://www.seu.edu.cn/english/) and my master’s degree from [Boston University](https://www.bu.edu/).
 
-My doctoral research focused on color constancy via deep learning. I find color fascinating because it lies at the boundary between the world as it is and the world as we perceive it.
+My doctoral research focused on [color constancy](https://en.wikipedia.org/wiki/Color_constancy) via deep learning. I find color fascinating because it lies at the boundary between the world as it is and the world as we perceive it.
 
 Outside of research, I find my peace and freedom in driving alone at nightfall.
 
@@ -23,6 +23,16 @@ Outside of research, I find my peace and freedom in driving alone at nightfall.
   <a href="https://scholar.google.com/citations?user=qOiTDoIAAAAJ&hl=en"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
   <a href="https://github.com/NothingIknow"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
 </p>
+
+## News
+
+<div class="about-news" markdown="1">
+- **[Dec 2026]** Juventus thrashed Udinese 4–0. Forza Juve!
+- **[Nov 2026]** I can do 10 pull-ups in a row now. New personal SOTA!
+- **[Oct 2026]** Finished reading *The Birth of Classical Europe: From Troy to Augustine*.
+- **[Sep 2026]** Enjoyed a road trip in Sweden and went hiking on a small island.
+- **[Aug 2026]** Back to Immortal 1 in Valorant before my new job starts.
+</div>
 
 ## Publications
 
