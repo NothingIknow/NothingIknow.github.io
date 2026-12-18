@@ -10,7 +10,7 @@ redirect_from:
 
 <div class="about-intro" markdown="1">
 
-My name is Shuwei Li (李书伟). I will soon be joining a research lab in Singapore as a research fellow, working on parametric memory. I received my Ph.D. from the [National University of Singapore](https://www.nus.edu.sg/), where I was advised by Prof. [Robby T. Tan](https://tanrobby.github.io/). Prior to that, I received my bachelor’s degree from [Southeast University](https://www.seu.edu.cn/english/) and my master’s degree from [Boston University](https://www.bu.edu/).
+My name is Shuwei Li (李书伟). I will soon be joining Prof. [Chen Change Loy](https://www.mmlab-ntu.com/person/ccloy/)'s [MMLab@NTU](https://www.mmlab-ntu.com/) at [Nanyang Technological University](https://www.ntu.edu.sg/) as a research fellow, working on parametric memory. I received my Ph.D. from the [National University of Singapore](https://www.nus.edu.sg/), where I was advised by Prof. [Robby T. Tan](https://tanrobby.github.io/). Prior to that, I received my bachelor’s degree from [Southeast University](https://www.seu.edu.cn/english/) and my master’s degree from [Boston University](https://www.bu.edu/).
 
 My doctoral research focused on [color constancy](https://en.wikipedia.org/wiki/Color_constancy) via deep learning. I find color fascinating because it lies at the boundary between the world as it is and the world as we perceive it.
 
