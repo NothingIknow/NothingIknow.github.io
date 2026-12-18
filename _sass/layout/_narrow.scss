@@ -109,6 +109,19 @@ $narrow-width: 760px;
   }
 }
 
+.corr-icon {
+  font-size: 0.72em;
+  vertical-align: 0.35em;
+  margin-left: 0.12em;
+}
+
+.pub-legend {
+  font-size: 0.8em;
+  color: var(--global-text-color-light);
+  margin-top: -0.6em;
+  margin-bottom: 1.2em;
+}
+
 /* Justify body text across the column (about intro + publication excerpts) */
 .page__content p,
 .archive__item-excerpt {

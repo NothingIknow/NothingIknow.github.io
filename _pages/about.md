@@ -36,6 +36,8 @@ Outside of research, I find my peace and freedom in driving alone at nightfall.
 
 ## Publications
 
+<p class="pub-legend">* equal contribution, <i class="fas fa-envelope corr-icon" aria-hidden="true"></i> corresponding author</p>
+
 {% include base_path %}
 
 {% for post in site.publications reversed %}

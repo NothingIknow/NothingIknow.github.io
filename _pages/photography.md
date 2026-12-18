@@ -5,7 +5,7 @@ author_profile: false
 ---
 {% include base_path %}
 
-No agenda here — I mostly just shoot for the vibe.
+No agenda here. I mostly just shoot for the vibe.
 
 {% assign ordered = site.data.photo_order %}
 
